@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this simulation framework or institutional model in your research, please cite the following working paper."
+title: "Conditional Public Recovery Contracts in a High-Productivity Economy: Second-Order Anti-Arbitrage Design, Constitutional Firewalls, and Stochastic Simulation"
+authors:
+  - family-names: "Liu"
+    given-names: "Zibo"
+    orcid: "https://orcid.org/0009-0000-4502-7520"
+    affiliation: "Independent Researcher"
+date-released: 2027-01-01
+url: "https://ssrn.com/abstract=7892740"
+repository-code: "https://github.com/6zbSamuel/Conditional_Public_Recovery_Contracts_Zibo_Liu"
+keywords:
+  - "Conditional Recovery Contract"
+  - "Swing Institution"
+  - "Bankruptcy Reform"
+  - "DIP Financing"
+  - "Judgment-Proofness"
+  - "Agent-Based Simulation"
+  - "Creative Destruction"
+license: "MIT"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Liu"
+      given-names: "Zibo"
+      orcid: "https://orcid.org/0009-0000-4502-7520"
+  title: "Conditional Public Recovery Contracts in a High-Productivity Economy: Second-Order Anti-Arbitrage Design, Constitutional Firewalls, and Stochastic Simulation"
+  journal: "SSRN Electronic Journal"
+  year: 2027
+  url: "https://ssrn.com/abstract=7892740"
+  notes: "SSRN Working Paper No. 7892740"
