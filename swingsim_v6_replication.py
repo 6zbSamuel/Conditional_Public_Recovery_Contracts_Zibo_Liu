@@ -1,3 +1,12 @@
+"""
+SwingSimV6 Replication Package
+Paper:  Conditional Public Recovery Contracts in a High-Productivity Economy:
+        Second-Order Anti-Arbitrage Design, Constitutional Firewalls, and Stochastic Simulation
+Author: Zibo Liu (刘子博), Independent Researcher
+ORCID:  https://orcid.org/0009-0000-4502-7520
+SSRN:   https://ssrn.com/abstract=7892740 (SSRN Working Paper No. 7892740)
+Copyright (c) 2027 Zibo Liu. Licensed under CC BY-NC-ND 4.0 (attribution & citation required).
+"""
 import json
 import os
 import numpy as np

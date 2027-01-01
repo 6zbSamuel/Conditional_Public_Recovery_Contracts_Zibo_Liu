@@ -1,0 +1,30 @@
+COPYRIGHT AND LICENSING NOTICE
+==============================
+
+Project: Conditional Public Recovery Contracts in a High-Productivity Economy (SwingSimV6)
+Author:  Zibo Liu (刘子博), Independent Researcher
+ORCID:   https://orcid.org/0009-0000-4502-7520
+SSRN ID: 7892740 (https://ssrn.com/abstract=7892740)
+Date:    January 1, 2027
+
+Copyright (c) 2027 Zibo Liu. All rights reserved under the terms below.
+
+1. MANUSCRIPTS, MATHEMATICAL PROOFS, TABLES, AND FIGURES
+   All working paper manuscripts (.pdf and .docx, both English and Chinese editions),
+   theoretical formulations, tables, and figures in this repository are licensed under the
+   Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License
+   (CC BY-NC-ND 4.0), identical to the license registered on SSRN (Abstract ID: 7892740).
+
+   - Attribution (BY): You must give appropriate credit to Zibo Liu (ORCID: 0009-0000-4502-7520)
+     and cite SSRN Working Paper No. 7892740.
+   - NonCommercial (NC): You may not use the material for commercial purposes.
+   - NoDerivatives (ND): If you remix, transform, or build upon the manuscript text,
+     you may not distribute the modified manuscript as your own work. Unauthorized tampering,
+     plagiarism, or misattribution is strictly prohibited.
+   Full legal text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+2. SIMULATION SOURCE CODE (swingsim_v6_replication.py)
+   Academic researchers are permitted to run and extend the simulation code for non-commercial
+   academic replication and peer research, PROVIDED THAT this copyright notice, the author's
+   ORCID (0009-0000-4502-7520), and an explicit academic citation to SSRN Working Paper
+   No. 7892740 are retained in all copies, forks, and resulting publications.
