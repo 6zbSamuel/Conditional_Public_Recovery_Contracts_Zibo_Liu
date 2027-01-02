@@ -4,10 +4,12 @@
 
 [![SSRN](https://img.shields.io/badge/SSRN-7892740-1B365D)](https://ssrn.com/abstract=7892740)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--4502--7520-A6CE39)](https://orcid.org/0009-0000-4502-7520)
+[![Sister Paper](https://img.shields.io/badge/SSRN_Sister_Paper-7893565-0B3D91)](https://ssrn.com/abstract=7893565)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB)](./swingsim_v6_replication.py)
 
 **Author:** Zibo Liu (刘子博), Independent Researcher  
 **SSRN Working Paper:** [https://ssrn.com/abstract=7892740](https://ssrn.com/abstract=7892740) (`Abstract ID: 7892740`)  
+**Sister Paper (Micro Behavioral Layer):** [`SSRN 7893565`](https://ssrn.com/abstract=7893565) | [GitHub Repo](https://github.com/6zbSamuel/Post_Scarcity_Human_Motivation_Zibo_Liu)  
 **JEL Classification:** `G33`, `D82`, `H81`, `L51`, `O33`
 
 ---
@@ -77,6 +79,12 @@ Running `swingsim_v6_replication.py` reproduces all 20-seed paired Monte Carlo b
   url     = {https://ssrn.com/abstract=7892740}
 }
 ```
+
+---
+
+## Research Integrity & Generative AI Disclosure
+
+In accordance with Elsevier / SSRN / COPE transparency guidelines, during the preparation of this work the author used **Google Antigravity (powered by Google Gemini)** strictly as a technical research assistant for: (1) mathematical formalization and Word OMML equation typesetting; (2) Python simulation and plotting implementation (`SwingSimV6`); (3) bibliographic metadata cross-verification; and (4) Chinese-to-English academic translation and stylistic refinement. All core theoretical constructs—including the foundational *Swing Institution* philosophy, exogenous UBI decoupling premise, diagnosis of first-order fraud and second-order backlashes (state balance-sheet capture, pre-emptive bank runs, shadow round-tripping, bureaucratic blame-avoidance paralysis), and the constitutional firewall closed-loop architecture—originate **100% from the human author (Zibo Liu)**. The author reviewed, audited, and edited all equations, simulation code, data outputs, and references, and takes full responsibility for the publication.
 
 ---
 
